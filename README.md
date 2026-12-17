@@ -34,3 +34,15 @@ python3 -m http.server 4173
 ```
 
 Open `http://localhost:4173` in a browser.
+
+
+## Page-level documentation and AI-readable specifications
+
+Every HTML page must have a matching Markdown companion in the same directory and with the same basename. This is mandatory for all new and existing pages.
+
+- Read [PAGE_DOCUMENTATION_STANDARD.md](PAGE_DOCUMENTATION_STANDARD.md) before making website changes.
+- Use [PAGE_REGISTRY.md](PAGE_REGISTRY.md) to find the page inventory and product sequence.
+- Track product completion in [PRODUCT_COMPLETION_TRACKER.md](PRODUCT_COMPLETION_TRACKER.md).
+- Current page companions: [index.md](index.md), [emenu/index.md](emenu/index.md), [contact.md](contact.md), [privacy-policy.md](privacy-policy.md), and [terms-and-conditions.md](terms-and-conditions.md).
+
+Update the HTML and its companion Markdown together in the same pull request. Markdown documents the intended behaviour and QA evidence; it does not replace browser testing or prove that a feature is implemented.
